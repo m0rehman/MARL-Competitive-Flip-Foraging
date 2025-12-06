@@ -3,6 +3,8 @@ plot learning curves from training logs
 
 usage:
     python plot_learning_curves.py --logs logs_lstm/training_log.json logs_mlp/training_log.json --labels LSTM MLP
+
+WARNING: Issues with wrappers, doesn't generate accurate plots
 """
 import json
 import matplotlib.pyplot as plt
